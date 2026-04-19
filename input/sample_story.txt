@@ -1,0 +1,8 @@
+User Story:
+As a user, I want to log in to the application so that I can access my dashboard.
+
+Acceptance Criteria:
+1. User should be able to login with valid username and password
+2. Error message should be shown for invalid credentials
+3. Login button should be disabled if fields are empty
+4. Password should be masked

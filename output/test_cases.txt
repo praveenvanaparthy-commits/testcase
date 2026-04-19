@@ -1,0 +1,7 @@
+Test case 1: Validate 'User Story:'
+Test case 2: Validate 'As a user, I want to log in to the application so that I can access my dashboard.'
+Test case 3: Validate 'Acceptance Criteria:'
+Test case 4: Validate '1. User should be able to login with valid username and password'
+Test case 5: Validate '2. Error message should be shown for invalid credentials'
+Test case 6: Validate '3. Login button should be disabled if fields are empty'
+Test case 7: Validate '4. Password should be masked'
